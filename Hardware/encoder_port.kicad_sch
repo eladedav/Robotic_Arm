@@ -6,29 +6,466 @@
 	(paper "A4")
 	(title_block
 		(title "Encoder")
-		(comment 1 "Section only. No parts placed.")
+		(comment 1 "SPI port to an AS5048A on its own board.")
+		(comment 2 "Encoder supply is not connected to the 3.3 V rail.")
 	)
-	(lib_symbols)
-	(text "SPI connector for the AS5048A on its own board."
-		(exclude_from_sim no)
-		(at 12 20 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
+	(lib_symbols
+(symbol "Connector_Generic:Conn_01x07"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
 		)
-		(uuid "bed5e3d3-6913-48ff-9adb-f3e7fb6d21ce")
-	)
-	(text "Encoder"
 		(exclude_from_sim no)
-		(at 12 12 0)
-		(effects
-			(font
-				(size 2.54 2.54)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left top)
 		)
-		(uuid "bf2f4cea-ff3a-4ab5-be14-22059350e2c2")
+		(property "Value" "Conn_01x07"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x07_1_1"
+			(rectangle
+				(start -1.27 8.89)
+				(end 1.27 -8.89)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 7.747)
+				(end 0 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 7.62 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
 	)
+(symbol "power:GND"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	)
+	(wire (pts (xy 38.1 38.1) (xy 25.4 38.1)) (stroke (width 0.4) (type solid)) (uuid "9a1aa1ef-3d7b-4636-8ea6-29f868ae5bfb"))
+	(wire (pts (xy 25.4 38.1) (xy 25.4 27.94)) (stroke (width 0.4) (type solid)) (uuid "2f72da8b-92d6-40d7-818e-24a2f08cd1ed"))
+	(wire (pts (xy 38.1 40.64) (xy 20.32 40.64)) (stroke (width 0.4) (type solid)) (uuid "a1a9e444-e8de-4836-93ff-2d45c5d867ac"))
+	(wire (pts (xy 38.1 43.18) (xy 20.32 43.18)) (stroke (width 0.4) (type solid)) (uuid "b9cf6b83-a6da-4a03-a972-4ce977271ff6"))
+	(wire (pts (xy 38.1 45.72) (xy 20.32 45.72)) (stroke (width 0.4) (type solid)) (uuid "fd5fe182-33a4-4f52-a28a-10f1b3e18784"))
+	(wire (pts (xy 38.1 48.26) (xy 20.32 48.26)) (stroke (width 0.4) (type solid)) (uuid "c4b26460-ff09-44d1-accd-b57a93448be8"))
+	(wire (pts (xy 38.1 50.8) (xy 20.32 50.8)) (stroke (width 0.4) (type solid)) (uuid "559320d5-2cb9-42fe-ba99-1685ffbe895f"))
+	(wire (pts (xy 38.1 53.34) (xy 20.32 53.34)) (stroke (width 0.4) (type solid)) (uuid "a247819d-d3fa-4282-9f7b-47d3cf0437e4"))
+	(wire (pts (xy 25.4 38.1) (xy 12.7 38.1)) (stroke (width 0.4) (type solid)) (uuid "6e32413f-d32c-4c6b-9388-0fafa074521f"))
+	(hierarchical_label "CSn" (shape input) (at 20.32 40.64 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7958ae13-7483-4eef-a81d-b86fd45c4f85"))
+	(hierarchical_label "CLK" (shape input) (at 20.32 43.18 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2c89a834-a6a7-4950-84b5-396419a633d9"))
+	(hierarchical_label "MOSI" (shape input) (at 20.32 45.72 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "38850be5-17e3-44da-ac3a-9e90c3590f89"))
+	(hierarchical_label "MISO" (shape output) (at 20.32 48.26 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "25208710-0384-4994-ae07-469dec0d6a42"))
+	(hierarchical_label "PWM" (shape output) (at 20.32 50.8 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fedd941a-937f-4459-8674-75393b444b6b"))
+	(hierarchical_label "ENC_VDD" (shape bidirectional) (at 20.32 53.34 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "efba4866-2b9e-4461-ac3b-b7d2410271c6"))
+	(hierarchical_label "GND" (shape bidirectional) (at 12.7 38.1 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5fe0aaae-fa9a-4d74-9d46-5f95eb777578"))
+	(text "J3 goes to an AS5048A on its own board. The housing is not chosen." (exclude_from_sim no) (at 20.32 71.12 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "6fa217da-cd12-4cb7-8a26-9567e39ba7c5"))
+	(text "Pin 1 GND. Pin 2 CSn. Pin 3 CLK. Pin 4 MOSI. Pin 5 MISO. Pin 6 PWM. Pin 7 encoder supply." (exclude_from_sim no) (at 20.32 76.2 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "fe3cc831-63ff-4359-be55-8e8abd1863e5"))
+	(text "Pin 7 is not tied to this board's 3.3 V. The encoder supply voltage is not chosen." (exclude_from_sim no) (at 20.32 81.28 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "a715d7ec-eff8-4efa-88aa-052f60ac4335"))
+	(text "On the encoder board, 3.3 V mode shorts VDD3V to VDD5V. 5 V mode uses the internal LDO and a 10 uF capacitor from VDD3V to GND." (exclude_from_sim no) (at 20.32 86.36 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "147d7953-2e3d-4cce-9350-cebdcd49c9fe"))
+	(text "IC pins 5, 6, and 7 go to GND. IC pins 8, 9, and 10 stay open. SPI has no specified pull-up." (exclude_from_sim no) (at 20.32 91.44 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "1b091747-4097-41a7-82c9-2a416c1143c5"))
+	(text "The magnet is not chosen. The field at the die has to be plus or minus 30 mT to 70 mT." (exclude_from_sim no) (at 20.32 96.52 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "70efc42a-734d-4c6c-924e-7d23b105f0f3"))
+	(symbol (lib_id "Connector_Generic:Conn_01x07") (at 43.18 45.72 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "71cfd83b-2cdb-4ced-8747-7c8f426d0d52")
+		(property "Reference" "J3" (at 45.72 43.18 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "ENC" (at 45.72 48.26 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 43.18 45.72 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 43.18 45.72 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "eb4643eb-462e-41de-a35d-ad56a6f53111")) (pin "2" (uuid "8ba3dafd-6711-44ad-949e-42abedefc506")) (pin "3" (uuid "a80038f5-aae1-42c0-ba03-17ab04fc1a7c")) (pin "4" (uuid "26d6b1ec-e783-4ddf-b0c9-9d4b9a1479f8")) (pin "5" (uuid "0df87f71-b292-4be4-aa3a-e6c9d1243c80")) (pin "6" (uuid "8df65a98-6405-4e4b-b80c-58c4bbfe07be")) (pin "7" (uuid "81ba8095-7eab-46a2-85b3-a813e9a9ebdb"))
+		(instances (project "Driver NEMA 17" (path "/b05997d5-7443-476c-adbb-b1fecaa01b1b/68548c92-4ee0-48f1-9d62-ce5faba91354" (reference "J3") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 25.4 27.94 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "96caac00-b67f-414d-90dd-18d8306040ad")
+		(property "Reference" "#PWR93" (at 27.939999999999998 25.400000000000002 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 27.939999999999998 30.48 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 25.4 27.94 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 25.4 27.94 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "06b58fb7-8f4b-469a-a8fd-7131ae492a77"))
+		(instances (project "Driver NEMA 17" (path "/b05997d5-7443-476c-adbb-b1fecaa01b1b/68548c92-4ee0-48f1-9d62-ce5faba91354" (reference "#PWR93") (unit 1))))
+	)
+	(embedded_fonts no)
 )
