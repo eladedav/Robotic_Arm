@@ -1,0 +1,26 @@
+# KiCad temporary and backup files
+.history/
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_pro-bak
+*-backups/
+_autosave-*
+*.tmp
+*.bak
+*.bck
+*.000
+*~
+*.lck
+~*.lck
+fp-info-cache
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+
+# Exported netlists, autorouter, and BOM files
+*.net
+*.dsn
+*.ses
+*.xml
+*.csv

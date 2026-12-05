@@ -1,0 +1,34 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a57770f2-911f-4cbe-bab7-037a5c516577")
+	(paper "A4")
+	(title_block
+		(title "Motor")
+		(comment 1 "Section only. No parts placed.")
+	)
+	(lib_symbols)
+	(text "Four-pin bipolar connector. Black and green are one winding. Red and blue are the other."
+		(exclude_from_sim no)
+		(at 12 20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4ba019a5-daa6-4817-a668-0fc348caff8d")
+	)
+	(text "Motor"
+		(exclude_from_sim no)
+		(at 12 12 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "5affd515-82d9-499a-a8b6-26257f6acc8a")
+	)
+)

@@ -1,0 +1,34 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "02c2d177-5a2d-49a7-87a1-72a04de65262")
+	(paper "A4")
+	(title_block
+		(title "Encoder")
+		(comment 1 "Section only. No parts placed.")
+	)
+	(lib_symbols)
+	(text "SPI connector for the AS5048A on its own board."
+		(exclude_from_sim no)
+		(at 12 20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "bed5e3d3-6913-48ff-9adb-f3e7fb6d21ce")
+	)
+	(text "Encoder"
+		(exclude_from_sim no)
+		(at 12 12 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "bf2f4cea-ff3a-4ab5-be14-22059350e2c2")
+	)
+)

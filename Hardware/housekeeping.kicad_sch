@@ -1,0 +1,34 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ef659104-2abd-4d19-a5f0-b1adbd146da3")
+	(paper "A4")
+	(title_block
+		(title "Housekeeping")
+		(comment 1 "Section only. No parts placed.")
+	)
+	(lib_symbols)
+	(text "Status LED, test points, and the ESP programming header."
+		(exclude_from_sim no)
+		(at 12 20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "945dd5bf-adf9-43d0-9f24-365eee7623d3")
+	)
+	(text "Housekeeping"
+		(exclude_from_sim no)
+		(at 12 12 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "c4304572-e9f4-4b0a-8100-e7fd5d84decb")
+	)
+)

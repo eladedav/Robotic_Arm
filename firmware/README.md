@@ -11,7 +11,7 @@ ESP32 firmware for a 4-axis stepper robotic arm with HTTP control (`/rotate`, `/
 | J2 | GPIO33 | GPIO32 | GPIO22 |
 | J3 | GPIO23 | GPIO18 | GPIO19 |
 
-> These values come from `main/board_pins.h`.
+> These values come from `main-esp-for-all-drivers/board_pins.h`.
 
 ## HTTP API
 
@@ -53,15 +53,15 @@ Exit monitor with `Ctrl-]`.
 
 ## Main Config Files
 
-- `main/board_pins.h`: STEP/DIR/EN GPIO mapping
-- `main/config.c`: mechanics (`full_steps_per_rev`, `microsteps`, `gear_ratio`), direction inversion (`dir_inverted`), and limits
-- `main/comms.c`: HTTP endpoints
-- `main/motion.c`: motion planning and command handling
-- `main/pulse_gen.c`: hardware pulse generator
+- `main-esp-for-all-drivers/board_pins.h`: STEP/DIR/EN GPIO mapping
+- `main-esp-for-all-drivers/config.c`: mechanics (`full_steps_per_rev`, `microsteps`, `gear_ratio`), direction inversion (`dir_inverted`), and limits
+- `main-esp-for-all-drivers/comms.c`: HTTP endpoints
+- `main-esp-for-all-drivers/motion.c`: motion planning and command handling
+- `main-esp-for-all-drivers/pulse_gen.c`: hardware pulse generator
 
 ## Invert Joint Direction
 
-If one motor rotates opposite to your expected `R/L` command, set that joint's `dir_inverted` in `main/config.c`:
+If one motor rotates opposite to your expected `R/L` command, set that joint's `dir_inverted` in `main-esp-for-all-drivers/config.c`:
 
 ```c
 .dir_inverted = true,

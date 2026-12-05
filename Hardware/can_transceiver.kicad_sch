@@ -1,0 +1,34 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "538a4027-890d-42d1-ae0d-209c60bfdab0")
+	(paper "A4")
+	(title_block
+		(title "CAN module")
+		(comment 1 "Section only. No parts placed.")
+	)
+	(lib_symbols)
+	(text "3.3 V CAN transceiver between the controller and the bus cable."
+		(exclude_from_sim no)
+		(at 12 20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d0e818dc-7e7a-4349-b9c2-ffb775928629")
+	)
+	(text "CAN module"
+		(exclude_from_sim no)
+		(at 12 12 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "fbbe3f91-155c-4a0c-8800-baf0b9778a31")
+	)
+)

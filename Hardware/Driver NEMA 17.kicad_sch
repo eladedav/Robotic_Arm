@@ -1,0 +1,340 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b05997d5-7443-476c-adbb-b1fecaa01b1b")
+	(paper "A3")
+	(title_block
+		(title "Joint driver")
+		(comment 1 "One titled section per circuit. No parts placed.")
+	)
+	(lib_symbols)
+	(sheet
+		(at 330 105)
+		(size 80 90)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "28579be4-3744-44da-b93f-d54a04c51967")
+		(property "Sheetname" "Motor"
+			(at 332 107 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "motor_port.kicad_sch"
+			(at 332 193 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Driver NEMA 17"
+				(path "/b05997d5-7443-476c-adbb-b1fecaa01b1b"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210 10)
+		(size 200 95)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4644f1ce-b348-41bf-a0b9-c340419cb2e3")
+		(property "Sheetname" "CAN module"
+			(at 212 12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "can_transceiver.kicad_sch"
+			(at 212 103 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Driver NEMA 17"
+				(path "/b05997d5-7443-476c-adbb-b1fecaa01b1b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 208.73 195)
+		(size 201.48 57.73)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "66440c8f-04aa-4d6c-9d85-637a40b8a27a")
+		(property "Sheetname" "Housekeeping"
+			(at 210.73 197 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "housekeeping.kicad_sch"
+			(at 210.73 253 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Driver NEMA 17"
+				(path "/b05997d5-7443-476c-adbb-b1fecaa01b1b"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 10 195)
+		(size 200 60)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "68548c92-4ee0-48f1-9d62-ce5faba91354")
+		(property "Sheetname" "Encoder"
+			(at 12 197 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "encoder_port.kicad_sch"
+			(at 12 253 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Driver NEMA 17"
+				(path "/b05997d5-7443-476c-adbb-b1fecaa01b1b"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190 105)
+		(size 140 90)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9873da2b-cb59-47a2-829b-44b159965489")
+		(property "Sheetname" "Driver"
+			(at 192 107 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "driver_stage.kicad_sch"
+			(at 192 193 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Driver NEMA 17"
+				(path "/b05997d5-7443-476c-adbb-b1fecaa01b1b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 10 10)
+		(size 200 95)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "da9b3293-685a-4945-a538-d843d62c2444")
+		(property "Sheetname" "48 V to 3.3 V supply"
+			(at 14.732 13.716 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "supply_48_to_3v3.kicad_sch"
+			(at 12 103 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Driver NEMA 17"
+				(path "/b05997d5-7443-476c-adbb-b1fecaa01b1b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 10 105)
+		(size 180 90)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f2c46759-c150-46c5-adf6-42a7c368acdf")
+		(property "Sheetname" "Controller"
+			(at 12 107 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "esp_controller.kicad_sch"
+			(at 12 193 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Driver NEMA 17"
+				(path "/b05997d5-7443-476c-adbb-b1fecaa01b1b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

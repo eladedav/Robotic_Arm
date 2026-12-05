@@ -1,0 +1,34 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4a94751c-6fb5-4ad7-a507-d07dff9ff20b")
+	(paper "A4")
+	(title_block
+		(title "48 V to 3.3 V supply")
+		(comment 1 "Section only. No parts placed.")
+	)
+	(lib_symbols)
+	(text "48 V input: connector, protection, filter, bulk capacitors. 3.3 V buck: the only logic supply. CANH and CANL pass through from the cable."
+		(exclude_from_sim no)
+		(at 12 20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3d7191cb-b6dd-42bf-9275-4aa28f233f46")
+	)
+	(text "48 V to 3.3 V supply"
+		(exclude_from_sim no)
+		(at 12 12 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "7f9329cf-55a9-4b1c-87c0-aed3b1fb5a80")
+	)
+)

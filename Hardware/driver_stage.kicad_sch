@@ -1,0 +1,34 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c464bc61-4291-4db3-b7d5-d06e9f9cac39")
+	(paper "A4")
+	(title_block
+		(title "Driver")
+		(comment 1 "Section only. No parts placed.")
+	)
+	(lib_symbols)
+	(text "One bipolar channel, sized for 3.0 A from +48V. Driver IC is not selected. EN is active low."
+		(exclude_from_sim no)
+		(at 12 20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "69529d98-6ce0-46ad-bfc7-3860eac20be9")
+	)
+	(text "Driver"
+		(exclude_from_sim no)
+		(at 12 12 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "ec1f81be-bf71-4e2f-a61e-fd9baa632ee9")
+	)
+)

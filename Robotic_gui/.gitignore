@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated at runtime
+envelope_map.json
+envelope_map.csv
+*.collision.urdf
