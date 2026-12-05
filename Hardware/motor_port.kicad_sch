@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Motor")
-		(comment 1 "Section only. No parts placed.")
+		(comment 1 "The plug is on the joint sheet.")
 	)
 	(lib_symbols)
-	(text "Four-pin bipolar connector. Black and green are one winding. Red and blue are the other."
+	(text "The four-pin plug is on the joint sheet. Pin 1 black and pin 2 green are one winding. Pin 3 red and pin 4 blue are the other."
 		(exclude_from_sim no)
 		(at 12 20 0)
 		(effects
